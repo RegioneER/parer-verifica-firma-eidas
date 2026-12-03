@@ -114,6 +114,18 @@ class EidasHelperTest {
         assertEquals("application/octet-stream", eidasHelper.detectMimeType(input));
     }
 
+    @Test
+    void testMimeTypeWavOltre4GiB() {
+        for (String magic : new String[] {
+                "RIFF", "RF64", "BW64"
+        }) {
+            byte[] header = (magic + "\u00ff\u00ff\u00ff\u00ffWAVEds64")
+                    .getBytes(StandardCharsets.ISO_8859_1);
+            assertEquals("audio/vnd.wave",
+                    eidasHelper.detectMimeType(new InMemoryDocument(header)), magic);
+        }
+    }
+
     // --- verifyAndExtractFileContent ---
 
     @Test

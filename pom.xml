@@ -2,7 +2,7 @@
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
 	<modelVersion>4.0.0</modelVersion>
 	<artifactId>verifica-firma-eidas</artifactId>
-	<version>1.34.1-SNAPSHOT</version>
+	<version>1.35.0</version>
 	<packaging>${packaging.type}</packaging>
 	<name>Verifica Firma EIDAS</name>
 	<description>Progetto per effettuare firme e validazioni con librerie DSS (EIDAS)</description>
@@ -22,9 +22,9 @@
 		<detectJavaApiLink>false</detectJavaApiLink>
         <!-- third party libs -->		
 		<dss.version>6.5</dss.version>
-		<springboot.version>4.1.1</springboot.version>
+		<springboot.version>4.2.0</springboot.version>
 		<springdoc-openapi-starter-webmvc-ui.version>3.1.1</springdoc-openapi-starter-webmvc-ui.version>
-		<tika.version>4.0.0</tika.version>
+		<tika.version>4.2.0</tika.version>
 		<httpcore5.version>5.4.3</httpcore5.version>
 		<httpclient5.version>5.6.4</httpclient5.version>
 		<bootstrap.version>4.6.2</bootstrap.version>
@@ -33,8 +33,9 @@
 		<highlightjs.version>11.11.1</highlightjs.version>
 		<highlightjs-badgejs.version>0.0.6</highlightjs-badgejs.version>
 		<font-awesome.version>6.7.2</font-awesome.version>
+		<!-- FOP: mantenere allineato a fop-core gestito dal BOM di DSS (report standard DSS) -->
 		<fop.version>2.11</fop.version>
-		<org-json.version>20251224</org-json.version>
+		<org-json.version>20260719</org-json.version>
 		<!-- custom libs -->
 		<verificafirma-eidas-beans.version>1.18.0</verificafirma-eidas-beans.version>
 		<start-class>it.eng.parer.eidas.web.VerificaFirmaEidasApplication</start-class>	

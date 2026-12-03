@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Estensioni ai mimetype di Tika (custom-mimetypes.xml nella root del classpath, unito a tika-mimetypes.xml). -->
+<mime-info>
+  <!-- WAV oltre 4 GiB: RF64 (EBU TECH 3306) / BW64 (ITU-R BS.2088) al posto di RIFF; senza questa
+       firma Tika li scambia per altri formati (es. CRL, LNK). -->
+  <mime-type type="audio/vnd.wave">
+    <magic priority="20">
+      <match value="RF64....WAVE" type="string" offset="0"
+             mask="0xFFFFFFFF00000000FFFFFFFF"/>
+      <match value="BW64....WAVE" type="string" offset="0"
+             mask="0xFFFFFFFF00000000FFFFFFFF"/>
+    </magic>
+  </mime-type>
+</mime-info>
